@@ -1,0 +1,11 @@
+RANCANGAN PERATURAN PRESIDEN REPUBLIK INDONESIA
+TENTANG PEDOMAN ETIKA DAN TATA KELOLA KECERDASAN ARTIFISIAL
+
+Pasal 1
+Penyelenggara Sistem Kecerdasan Artifisial dapat menerapkan prinsip transparansi dalam pengembangan model.
+
+Pasal 2
+Penggunaan data pribadi dalam pelatihan model kecerdasan artifisial memperhatikan ketentuan peraturan perundang-undangan.
+
+Pasal 3
+Penyelenggara layanan berbasis AI disarankan menyediakan mekanisme pengawasan manusia pada sektor strategis.

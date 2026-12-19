@@ -1,0 +1,147 @@
+[
+  {
+    "id": "rperpres-peta-jalan-ai-2026-2029",
+    "title": "Rancangan Perpres Peta Jalan Kecerdasan Artifisial Nasional (2026-2029)",
+    "short_name": "RPerpres Peta Jalan AI",
+    "authority": "Kemkomdigi / Sekretariat Negara",
+    "category": "AI Strategy & Governance",
+    "status": "draft",
+    "published_date": "2026-08-18",
+    "effective_date": null,
+    "horizon": "2026-2029",
+    "summary": "Kerangka strategis nasional pengembangan talenta, infrastruktur komputasi berdaulat, ekosistem riset, dan adopsi AI lintas sektor prioritas periode 2026-2029.",
+    "key_obligations": [
+      "Inventarisasi dan registrasi sistem AI berdampak tinggi pada sektor strategis",
+      "Kepatuhan standar tata kelola data latih dan transparansi model",
+      "Pelaporan insiden kegagalan sistem AI di sektor layanan publik dan infrastruktur vital"
+    ],
+    "developer_impact_tags": [
+      "model-registry",
+      "high-risk-ai",
+      "compute-governance",
+      "public-sector"
+    ],
+    "source_url": "https://jdih.komdigi.go.id"
+  },
+  {
+    "id": "rperpres-etika-ai-2026",
+    "title": "Rancangan Perpres Pedoman dan Tata Kelola Etika Kecerdasan Artifisial",
+    "short_name": "RPerpres Etika AI",
+    "authority": "Kemkomdigi",
+    "category": "AI Ethics & Safety",
+    "status": "draft",
+    "published_date": "2026-09-04",
+    "effective_date": null,
+    "horizon": "2026-2029",
+    "summary": "Pengaturan mengikat mengenai klasifikasi tingkat risiko AI, transparansi konten sintetis, mitigasi bias algoritmik, pengawasan manusia (human-in-the-loop), dan akuntabilitas penyelenggara sistem AI.",
+    "key_obligations": [
+      "Pelabelan dan watermarking konten sintetis (teks, audio, gambar, video)",
+      "Penilaian dampak algoritmik dan audit bias sebelum rilis produksi untuk AI berisiko tinggi",
+      "Mekanisme human-in-the-loop serta hak penjelasan atas keputusan otomatis"
+    ],
+    "developer_impact_tags": [
+      "synthetic-media",
+      "bias-audit",
+      "human-in-the-loop",
+      "explainability"
+    ],
+    "source_url": "https://jdih.komdigi.go.id"
+  },
+  {
+    "id": "pp-33-2026",
+    "title": "Peraturan Pemerintah Nomor 33 Tahun 2026 tentang Peraturan Pelaksanaan UU Pelindungan Data Pribadi",
+    "short_name": "PP No. 33/2026",
+    "authority": "Pemerintah RI / Kemkomdigi",
+    "category": "Data Protection",
+    "status": "enacted_pending_effective",
+    "published_date": "2026-01-16",
+    "effective_date": "2027-01-16",
+    "horizon": "2026-2027",
+    "summary": "Aturan pelaksana teknis UU PDP yang merinci kewajiban pengendali dan prosesor data pribadi, DPIA, penunjukan DPO, notifikasi pelanggaran data 3x24 jam, transfer data lintas batas, dan tata cara sanksi administratif.",
+    "key_obligations": [
+      "Notifikasi insiden kebocoran data pribadi paling lambat 3x24 jam",
+      "Pelaksanaan Data Protection Impact Assessment (DPIA) untuk pemrosesan berisiko tinggi termasuk AI/profiling",
+      "Penunjukan Pejabat Pelindungan Data Pribadi (DPO) bagi pemroses data skala besar",
+      "Verifikasi mekanisme transfer data lintas batas (cross-border data transfer)"
+    ],
+    "developer_impact_tags": [
+      "dpia",
+      "dpo",
+      "breach-72h",
+      "cross-border-transfer",
+      "profiling"
+    ],
+    "source_url": "https://jdih.setneg.go.id"
+  },
+  {
+    "id": "uu-27-2022-pdp",
+    "title": "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+    "short_name": "UU PDP (UU 27/2022)",
+    "authority": "DPR RI & Pemerintah RI",
+    "category": "Data Protection",
+    "status": "in_force",
+    "published_date": "2022-10-17",
+    "effective_date": "2024-10-17",
+    "horizon": "2024-2029",
+    "summary": "Payung hukum utama pelindungan data pribadi di Indonesia yang mengatur dasar pemrosesan yang sah, hak subjek data (termasuk hak menolak keputusan otomatis), serta sanksi denda administratif hingga 2% pendapatan tahunan.",
+    "key_obligations": [
+      "Persetujuan eksplisit (explicit consent) atau dasar pemrosesan sah sebelum pengumpulan data latih/inferensi",
+      "Pemenuhan hak subjek data untuk akses, koreksi, penghapusan, dan penolakan automated profiling",
+      "Kewajiban pengamanan teknis dan organisasi terhadap data pribadi spesifik (biometrik, kesehatan, keuangan)"
+    ],
+    "developer_impact_tags": [
+      "explicit-consent",
+      "automated-decision",
+      "biometrics",
+      "data-subject-rights"
+    ],
+    "source_url": "https://jdih.komdigi.go.id"
+  },
+  {
+    "id": "se-menkominfo-9-2023",
+    "title": "Surat Edaran Menteri Komunikasi dan Informatika Nomor 9 Tahun 2023 tentang Etika Kecerdasan Artifisial",
+    "short_name": "SE Menkominfo 9/2023",
+    "authority": "Kementerian Komunikasi dan Informatika (kini Kemkomdigi)",
+    "category": "AI Ethics & Soft Law",
+    "status": "in_force",
+    "published_date": "2023-12-19",
+    "effective_date": "2023-12-19",
+    "horizon": "2023-2026",
+    "summary": "Pedoman etik non-mengikat bagi penyelenggara sistem elektronik berbasis AI yang menekankan nilai inklusivitas, kemanusiaan, keamanan, aksesibilitas, transparansi, kredibilitas, dan akuntabilitas; menjadi rujukan awal sebelum RPerpres Etika AI disahkan.",
+    "key_obligations": [
+      "Penerapan prinsip transparansi dan pengungkapan interaksi dengan AI",
+      "Pencegahan diskriminasi dan perlindungan privasi dalam siklus pengembangan AI",
+      "Kesiapan audit internal dan mekanisme pengawasan manusia"
+    ],
+    "developer_impact_tags": [
+      "ethics-baseline",
+      "transparency",
+      "human-oversight"
+    ],
+    "source_url": "https://jdih.komdigi.go.id"
+  },
+  {
+    "id": "ruu-kks",
+    "title": "Rancangan Undang-Undang Keamanan dan Ketahanan Siber",
+    "short_name": "RUU KKS",
+    "authority": "BSSN / Pemerintah RI / DPR RI",
+    "category": "Cybersecurity & Critical Infrastructure",
+    "status": "bill",
+    "published_date": "2025-11-10",
+    "effective_date": null,
+    "horizon": "2026-2029",
+    "summary": "Rancangan legislasi keamanan siber nasional yang mengatur standar ketahanan infrastruktur informasi vital, kewajiban audit keamanan sistem AI/cloud, serta koordinasi respons insiden dengan CSIRT nasional.",
+    "key_obligations": [
+      "Penerapan standar manajemen keamanan siber pada infrastruktur informasi vital dan penyedia cloud/AI",
+      "Pelaporan insiden siber kritis dan kerentanan model/API kepada otoritas CSIRT",
+      "Kepatuhan uji penetrasi dan sertifikasi komponen keamanan sistem elektronik"
+    ],
+    "developer_impact_tags": [
+      "cyber-resilience",
+      "incident-reporting",
+      "api-security",
+      "vital-infrastructure"
+    ],
+    "source_url": "https://www.dpr.go.id"
+  }
+]

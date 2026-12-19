@@ -1,0 +1,14 @@
+RANCANGAN PERATURAN PRESIDEN REPUBLIK INDONESIA
+TENTANG PEDOMAN ETIKA DAN TATA KELOLA KECERDASAN ARTIFISIAL
+
+Pasal 1
+Penyelenggara Sistem Kecerdasan Artifisial wajib menerapkan prinsip transparansi, pelabelan konten sintetis, dan watermarking yang dapat diverifikasi oleh pengguna.
+
+Pasal 2
+Penggunaan data pribadi dan data biometrik dalam pelatihan model kecerdasan artifisial wajib memperoleh persetujuan eksplisit serta melalui penilaian DPIA sebelum pemrosesan risiko tinggi.
+
+Pasal 3
+Penyelenggara layanan berbasis AI berisiko tinggi wajib menyediakan mekanisme human-in-the-loop dan dilarang menggunakan keputusan otomatis penuh tanpa hak penjelasan bagi subjek data.
+
+Pasal 4
+Pelanggaran terhadap ketentuan Pasal 1 sampai dengan Pasal 3 dikenai sanksi administratif berupa teguran tertulis, penghentian sementara, hingga denda administratif, dengan pelaporan insiden kebocoran data paling lambat 3x24 jam.
