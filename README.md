@@ -1,5 +1,7 @@
 # Indonesian AI Policy & Roadmap Tracker (2026–2029)
 
+[![CI](https://github.com/nazaa-arch/indonesian-ai-policy-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/indonesian-ai-policy-tracker/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Toolkit Python **zero-dependency** (stdlib only) dan dasbor pemantau **Next.js App Router** untuk melacak draf regulasi kecerdasan artifisial (AI), pelindungan data pribadi (PDP), dan ketahanan siber di Indonesia periode **2026–2029**, lengkap dengan ringkasan dampak teknis bagi developer lokal.
 
 ## Tujuan Proyek
