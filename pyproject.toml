@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "indonesian-ai-policy-tracker"
-version = "0.1.0"
+version = "1.0.0"
 description = "Indonesian AI Policy & Roadmap Tracker (2026-2029): regulatory registry, Indonesian NLP clause diffing, JDIH feed parser, and developer compliance impact mapper."
 readme = "README.md"
 license = { text = "MIT" }
